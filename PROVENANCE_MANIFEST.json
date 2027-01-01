@@ -1,0 +1,111 @@
+{
+  "schema": "provenance-manifest/1",
+  "hash_algorithm": "CVE/1+SHA-256 (domain: graphmap/cve1\\0)",
+  "project": {
+    "title": "exploration-Collatz-and-its-related-conjectures",
+    "author": "Alexdere",
+    "license": "AGPL-3.0-or-later",
+    "version": "0.1.0",
+    "repository_url": "https://github.com/Alexdere/exploration-Collatz-and-its-related-conjectures",
+    "doi": null
+  },
+  "git": {
+    "remote_url": "https://github.com/Alexdere/exploration-Collatz-and-its-related-conjectures.git",
+    "branch": "main",
+    "parent_commit": "1583b41243e27e684104c78d1ba5ba57b8c06ac7",
+    "milestone_tags": []
+  },
+  "summary": {
+    "file_count": 17,
+    "total_bytes": 203269
+  },
+  "content_cve1_root": "32279a3b2a6ab386d1ef89e02f3389a3b17ebf4b7ff5e4e851dddbe848449743",
+  "note": "content_cve1_root is a pure deterministic function of the sorted `files` inventory (excluding PROVENANCE_MANIFEST.json and detached timestamp proofs). Committing this manifest never invalidates the root.",
+  "files": [
+    {
+      "path": ".github/workflows/provenance-release.yml",
+      "bytes": 2338,
+      "sha256": "cf3fbf5852bb8064e6410c8b43224cf08411f70f09728e4b02920491d9cdb2b5"
+    },
+    {
+      "path": ".zenodo.json",
+      "bytes": 691,
+      "sha256": "b22c440e369701ff846268e482a78b45842bcdf823a2043f0b9312445eed3fd2"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 825,
+      "sha256": "4fdeedc56ee2a1435d5af6727eaf440864cdfe3fe2f4c7395f50155dd36075cd"
+    },
+    {
+      "path": "COMMERCIAL_LICENSE.md",
+      "bytes": 1543,
+      "sha256": "5d4095df09f10541f77f18ab616aae985556db4153962f1c52e89fed3484f5d6"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 1504,
+      "sha256": "1a6422ccf9786637ec447a862ccfe8a98e0c6be374466a4ada2b82bd944e393f"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 34524,
+      "sha256": "8d56b405468aad11f87ab5763f901e276e08d9646ff5c8481b1762b6b789e9ed"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 675,
+      "sha256": "5bd0940dbc4e7da3a415991c8395acec567053a1923bfd7599f04e39b16e03d2"
+    },
+    {
+      "path": "PROJECT_OVERVIEW.md",
+      "bytes": 28961,
+      "sha256": "ea3bfa9f3417d1723f2abd344727a5d370c46d9c3cb261548ebd2301d7569305"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6837,
+      "sha256": "1938afddaad6b819bb52291a0c4702bfc74b64112fa5ae042d883a7e60f0176d"
+    },
+    {
+      "path": "conditional_proof_main.md",
+      "bytes": 18941,
+      "sha256": "c57780b5a7fb74006ffe0f8bee6f5ae65fc2316c837781541e0690d2b57e6d86"
+    },
+    {
+      "path": "near_identity_role.md",
+      "bytes": 20995,
+      "sha256": "65bf977f50ee128337daafde86bdf487c49564f9f478cfc47ab89ddfba94d7df"
+    },
+    {
+      "path": "route_1_partial_quotients.md",
+      "bytes": 13384,
+      "sha256": "18f5414829b23312e61c9108bc61407c11e984e67497c6166e675ef5cb0569b3"
+    },
+    {
+      "path": "route_2_pell_defect.md",
+      "bytes": 15637,
+      "sha256": "5f37713dc6682a8972c168261dcda9d9beaaf7d95e5ed25525512ec668f49aaf"
+    },
+    {
+      "path": "route_2_pell_defect_revised.md",
+      "bytes": 14448,
+      "sha256": "3593d61ca992edd3bb2694da2dd84f9523ad6e5d953567e833f91f4b189ccd76"
+    },
+    {
+      "path": "route_3_sign_coherence.md",
+      "bytes": 16579,
+      "sha256": "f1c7a18635efc1d5998be36eaa1ddeb04609b4c074d9cbb034eb136081c561f6"
+    },
+    {
+      "path": "tools/provenance_kit/cve1_hash.mjs",
+      "bytes": 3681,
+      "sha256": "1868018bd4a9e920cd17a73797c3e6fa96a64d705826e23cfa32b2e0b993d424"
+    },
+    {
+      "path": "tools/provenance_kit/stamp_repo.mjs",
+      "bytes": 21706,
+      "sha256": "712bfb5f1e1e68af628c00cc0e58354d191c0ed9e5401c956625e9cec72c158b"
+    }
+  ]
+}
